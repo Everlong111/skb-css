@@ -1,36 +1,36 @@
 @import url("https://bhl.scpwikicn.com/css/min/normalize.min.css");
 @import url("https://bhl.scpwikicn.com/css/min/black-highlighter.min.css");
-@import url('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap');
+@import URL('https://fonts.googleapis.com/css2?family=Fira+Code&display=swap');
 
 /* ============================================================
-   2. 全局根变量（合并了原分散的 :root 定义）
-   ============================================================ */
+2. 全局根变量（合并了原分散的 :root 定义）
+============================================================ */
 :root {
-    /* Logo */
-    --logo-image: url("https://skb-wiki-cn.wikidot.com/local--files/start/skb");
-    /* Logo尺寸 */
+    Logo
+    --logo-image: URL("https://s41.ax1x.com/2026/11/24/pnOC0w6.png");
+    Logo 尺寸
     --header-logo-size: 100px;
-    /* 增加页眉高度，防止大图标被切 */
+    增加页眉高度，防止大图标被切
     --header-height-on-desktop: 160px;
     --bright-accent: 0, 120, 215;
     --medium-accent: 0, 70, 150;
     --dark-accent: 0, 30, 80;
     --header-gradient-color: var(--medium-accent);
     /* 字体变量整合在此 */
-    --mono-font: "Fira Code", "Courier New", monospace;
+    --mono-font: "Fira Code", "Courier New", 单字格式;
 }
 
 /* ============================================================
-   3. 中文语言专属标题
-   ============================================================ */
+3. 中文语言专属标题
+============================================================ */
 :root:lang(cn) {
-    --header-title: "SKB联合会";
+    --header-title: "SKB 联合会";
     --header-subtitle: "求存 除敌 成就自我";
 }
 
 /* ============================================================
-   4. 强制覆盖Logo样式（如果变量不生效）
-   ============================================================ */
+强制覆盖 Logo 样式（如果变量不生效）
+============================================================ */
 #header::before {
     background-size: var(--header-logo-size) !important;
     width: var(--header-logo-size) !important;
