@@ -8,9 +8,9 @@
 :root {
     Logo
     --logo-image: URL("https://s41.ax1x.com/2026/11/24/pnOC0w6.png");
-    Logo 尺寸
+    Logo /* 尺寸 */
     --header-logo-size: 100px;
-    增加页眉高度，防止大图标被切
+    /* 增加页眉高度，防止大图标被切 */
     --header-height-on-desktop: 160px;
     --bright-accent: 0, 120, 215;
     --medium-accent: 0, 70, 150;
@@ -69,24 +69,24 @@
 .news-block .panel-body .alternate {
     padding: 5px 10px;
 }
-.news-block .news-title {
+.news-block .news-title{
     font-weight: bold;
     font-size: 110%;
     margin-bottom: 5px;
     color: #633;
 }
-.news-block .news-content {
+.news-block .news-content{
     margin: 5px 0;
 }
-.news-block .news-title > p,
-.news-block .news-content > p {
-    margin: 0;
+新闻区块中的标题标签
+新闻块中的新闻内容{
+    边距: 0;
 }
 
 /* ============================================================
-   7. 站点区块
-   ============================================================ */
-.international-block .panel-body {
+站点区块
+============================================================ */
+.international-block .panel-body{
     padding: 0;
 }
 .international-entry {
@@ -95,39 +95,39 @@
 .international-entry:nth-child(even),
 .alternate:nth-child(even) {
     background-color: rgba(255,255,255,.9);
-    border-top: solid 1px #eeeee0;
-    border-bottom: solid 1px #eeeee0;
+    border-top: 固体 1px #eeeee0;
+    border-bottom: 固体 1px #eeeee0;
 }
-.international-entry .international-logo {
-    width: 48px;
+.international-entry .international-logo{
+    宽度: 48px;
 }
-.international-entry .international-description {
+.international-entry .international-description{
     padding: 0 20px;
 }
-.international-entry .international-description > p {
-    padding: 0;
+国际条目 .国际描述 > p{
+    填充: 0;
 }
-.international-entry .international-description > p:first-child {
+国际条目 .国际描述 > p:first-child {
     font-size: 120%;
-    font-weight: bold;
+    font-weight: 加粗;
 }
-.international-entry .international-description > p:not(:first-child) {
+国际条目 .国际描述 > p:not(:first-child) {
     font-style: italic;
 }
 
 /* ============================================================
-   8. 内容面板通用
-   ============================================================ */
-.content-panel p, .content-panel .list-pages-box { padding: 0 0.75em; }
+8. 内容面板通用
+============================================================ */
+页面列表框{ padding: 0 0.75em; }
 
-.content-panel .list-pages-item {
+页面列表项{
     display: -webkit-flex;
     display: flex;
     -webkit-align-items: center;
     align-items: center;
     min-height: 20px;
 }
-.list-pages-item > div:first-child {
+div 标签first-child {
     -webkit-flex-grow: 1;
     flex-grow: 1;
 }
