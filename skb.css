@@ -8,7 +8,7 @@
 :root {
     Logo
     --logo-image: URL("https://s41.ax1x.com/2026/11/24/pnOC0w6.png");
-    Logo /* 尺寸 */
+    /* Logo 尺寸 */
     --header-logo-size: 100px;
     /* 增加页眉高度，防止大图标被切 */
     --header-height-on-desktop: 160px;
